@@ -96,7 +96,7 @@ iOS 와 Android 가 같은 동작을 하도록 맞출 때 기준 문서로 씁�
 
 ```bash
 node scripts/validate.mjs     # 구조·설계 규칙 검사
-node --test scripts/          # 검사기 테스트 6개
+node --test scripts/validate.test.mjs   # 검사기 테스트 6개
 ```
 
 ## License

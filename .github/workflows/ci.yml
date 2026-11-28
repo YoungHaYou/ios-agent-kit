@@ -16,4 +16,4 @@ jobs:
       - name: 플러그인 구조·설계 규칙
         run: node scripts/validate.mjs
       - name: 검사기 테스트
-        run: node --test scripts/
+        run: node --test scripts/validate.test.mjs
