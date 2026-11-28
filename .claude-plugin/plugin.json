@@ -1,0 +1,9 @@
+{
+  "name": "ios-agent-kit",
+  "description": "iOS 팀을 위한 Claude Code 에이전트: 코드에서 화면 명세 뽑기, 명세를 코드와 대조해 검수하기, iOS·Android 동작 차이 찾기, Swift 6 동시성 리뷰",
+  "version": "0.1.0",
+  "author": { "name": "YoungHaYou", "url": "https://github.com/YoungHaYou" },
+  "homepage": "https://github.com/YoungHaYou/ios-agent-kit",
+  "license": "MIT",
+  "keywords": ["ios", "swift", "swiftui", "spec", "code-review", "android", "agents"]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "younghayou",
+  "description": "YoungHaYou 의 Claude Code 플러그인",
+  "owner": { "name": "YoungHaYou", "url": "https://github.com/YoungHaYou" },
+  "plugins": [
+    {
+      "name": "ios-agent-kit",
+      "description": "iOS 화면 명세 작성·검수, iOS·Android 동작 차이, Swift 6 동시성 리뷰 에이전트",
+      "source": "./",
+      "category": "development"
+    }
+  ]
+}

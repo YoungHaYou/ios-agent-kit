@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "concurrency-reviewer output",
+  "type": "object",
+  "required": ["findings"],
+  "additionalProperties": false,
+  "properties": {
+    "findings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["file", "line", "category", "confidence", "scenario"],
+        "additionalProperties": false,
+        "properties": {
+          "file": { "type": "string", "pattern": "\\.swift$" },
+          "line": { "type": "integer", "minimum": 1 },
+          "category": { "enum": ["cancellation", "reentrancy", "isolation", "unchecked", "ordering", "continuation"] },
+          "confidence": { "enum": ["high", "low"] },
+          "scenario": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}
